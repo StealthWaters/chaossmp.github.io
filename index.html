@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ChaosSMP</title>
+  <link rel="icon" type="image/png" href="https://image2url.com/images/1754435862536-02539046-5524-4931-93b6-d43916c62f7e.png" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background: url('https://static.planetminecraft.com/files/resource_media/screenshot/1828/2018-07-15-17-17-34-1531693149.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #f0f0f0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(18, 18, 18, 0.85);
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: #f0f0f0;
+      padding: 15px 30px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    nav button:hover {
+      background: rgba(51, 51, 51, 0.7);
+    }
+    #content {
+      padding: 40px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.5);
+      min-height: calc(100vh - 50px);
+      box-sizing: border-box;
+    }
+    .server-ip-box {
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px solid white;
+      background-color: rgba(255, 255, 255, 0.1);
+      width: fit-content;
+      border-radius: 8px;
+      color: white;
+    }
+    .discord-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #5865F2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: 3.5em;
+      margin-bottom: 10px;
+      color: #e94560;
+    }
+    h2 {
+      font-size: 2em;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('rules')">Server Rules</button>
+  </nav>
+  <div id="content">
+    <div id="home">
+      <h1>Chaos-SMP</h1>
+      <h2>Welcome to Chaos-SMP</h2>
+      <p>Pure Vanilla Minecraft. No lore. Just pure chaos. Join and make your mark!</p>
+      <div class="server-ip-box">
+        Java IP: <code>30.ip.gl.ply.gg:53806</code><br />
+        Bedrock IP: <code>30.ip.gl.ply.gg</code> Port: <code>3432</code>
+      </div>
+      <a class="discord-btn" href="https://discord.gg/G5GkzEMand" target="_blank">
+        Join our Discord
+      </a>
+    </div>
+    <div id="rules" style="display:none;">
+      <h2>Server Rules</h2>
+      <ul style="list-style: none; padding-left: 0;">
+        <li>✅ No griefing or stealing</li>
+        <li>✅ Respect other players</li>
+        <li>✅ No hacks or exploits</li>
+        <li>✅ Keep chat friendly and fun</li>
+        <li>✅ No lore… no problem.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function showPage(page) {
+      document.getElementById('home').style.display = 'none';
+      document.getElementById('rules').style.display = 'none';
+      document.getElementById(page).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
